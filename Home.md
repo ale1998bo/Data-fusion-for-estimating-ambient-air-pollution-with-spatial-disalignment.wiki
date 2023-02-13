@@ -16,4 +16,4 @@ ticular air pollutant representing a complex mixture of solid and liquid parti-
 cles that can be generated from anthropogenic sources as vehicle emissions and
 power generation. High ambient P M2.5 have been consistently associated with
 increased risks of various adverse health outcomes. Hence the need to closely
-monitor P M2.5 evolution
+monitor P M2.5 evolution.
